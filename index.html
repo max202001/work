@@ -1,175 +1,164 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1885852395783864');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1885852395783864&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>Landing Page</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#e9efeb">
+<title>Work From Home | Handwriting Project</title>
 <style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Arial,sans-serif;
-}
-
-body{
-background:#0d2230;
-display:flex;
-justify-content:center; 
-align-items:center;
-min-height:100vh;
-padding:20px;
-}
-
-.container{
-width:100%;
-max-width:420px;
-text-align:center;
-}
-
-.logo{
-width:150px;
-height:150px;
-border-radius:50%;
-background:#fff;
-padding:8px;
-object-fit:cover;
-margin-bottom:20px;
-}
-
-h1{
-color:#6bff66;
-font-size:34px;
-margin-bottom:25px;
-}
-
-.btn{
-display:block;
-background:#66d0df;
-color:#fff;
-text-decoration:none;
-padding:18px;
-font-size:24px;
-font-weight:bold;
-border-radius:18px;
-border:3px solid #fff;
-box-shadow:0 0 25px #66d0df;
-margin-bottom:30px;
-}
-
-.timer{
-color:#fff;
-font-size:24px;
-margin-bottom:25px;
-}
-
-#count{
-font-size:70px;
-font-weight:bold;
-display:block;
-}
-
-.card{
-background:#fff;
-color:#222;
-padding:18px;
-border-radius:15px;
-margin:14px 0;
-font-size:20px;
-font-weight:bold;
-box-shadow:0 8px 20px rgba(0,0,0,.2);
-}
-
-.footer{
-color:#bbb;
-margin-top:25px;
-font-size:15px;
-}
+:root{--bg:#edf2ef;--panel:#e6ece8;--green:#103b2d;--green2:#0b3025;--ink:#203c32;--muted:#596c63;--line:#cbd6cf}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+main{min-height:100svh;display:flex;justify-content:center;align-items:center;padding:18px 14px 26px}
+.shell{width:min(100%,680px);background:var(--panel);border:1.5px solid var(--line);border-radius:30px;padding:clamp(20px,5vw,42px) clamp(18px,5vw,38px) 28px;text-align:center;box-shadow:0 12px 35px rgba(26,54,42,.05)}
+.logo{width:clamp(100px,25vw,148px);height:clamp(100px,25vw,148px);object-fit:contain;border-radius:50%;border:2px solid #91a198;padding:5px;background:#edf2ef;display:block;margin:0 auto 14px}
+.brand{font-size:clamp(14px,3.5vw,19px);font-weight:700;letter-spacing:2px;color:#53675d;margin:0 0 18px;text-transform:uppercase}
+.kicker{display:flex;align-items:center;gap:14px;justify-content:center;font-size:clamp(13px,3.6vw,17px);font-weight:700;letter-spacing:1.5px;margin:0 auto 18px;color:#304d41}
+.kicker:before,.kicker:after{content:"";height:1.5px;background:#c0cdc5;flex:1;max-width:110px}
+h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(34px,8.5vw,54px);line-height:1.08;color:#12372b;margin:0 auto 18px;max-width:590px}
+.rule{width:84px;height:4px;border-radius:9px;background:#b8c6bd;margin:0 auto 22px}
+.intro{font-size:clamp(16px,4.2vw,22px);line-height:1.55;color:#52645b;margin:0 auto 24px;max-width:560px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 22px}
+.feature{border:1.5px solid var(--line);border-radius:20px;min-height:120px;padding:16px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font-size:clamp(14px,3.8vw,18px);line-height:1.35;color:#293f36}
+.feature svg{width:38px;height:38px;stroke:#42584e;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cta{display:flex;align-items:center;justify-content:center;gap:14px;width:100%;min-height:76px;border-radius:20px;border:2px solid #45675a;background:linear-gradient(135deg,#164b38,#092c21);color:#fff;text-decoration:none;font-size:clamp(18px,4.5vw,25px);font-weight:700;padding:16px 12px;box-shadow:0 16px 28px rgba(9,48,35,.2);transition:transform .15s}
+.cta:active{transform:scale(.985)}
+.cta svg{width:34px;height:34px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linejoin:round}
+.small-note{display:flex;align-items:center;justify-content:center;gap:10px;color:#60736a;font-size:clamp(14px,3.8vw,18px);margin:18px 0 0;line-height:1.4}
+.small-note svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.7}
+.info-links{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;margin:24px 0 16px}
+.info-links button{border:0;background:none;color:#173e30;text-decoration:underline;text-underline-offset:4px;font:inherit;font-size:clamp(14px,3.8vw,18px);padding:4px;cursor:pointer}
+.notice{display:none;background:#dfe7e2;border-radius:17px;padding:16px 18px;margin:0 auto 16px;color:#2e443a;font-size:clamp(14px,3.7vw,18px);line-height:1.5;text-align:center}
+.notice.show{display:block}
+.notice h2{font-size:18px;margin:0 0 8px;color:#173e30}
+.notice p{margin:6px 0}
+.notice-actions{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-top:12px}
+.notice-actions button{border:1px solid #789084;border-radius:999px;padding:9px 14px;background:#f4f7f5;color:#173e30;font-weight:700;cursor:pointer}
+.notice-actions button.primary{background:#123c2d;color:#fff;border-color:#123c2d}
+.disclaimer{font-size:clamp(12px,3.2vw,16px);line-height:1.55;color:#718078;margin:14px auto 0;max-width:620px}
+.footer{margin:20px auto 0;padding-top:14px;border-top:1px solid #ccd7d0;color:#5f7168;font-size:12px;letter-spacing:1.5px;font-weight:700}
+.footer a{color:#123c2d;text-decoration:none}
+@media(max-width:380px){main{padding:10px 9px 18px}.shell{border-radius:23px;padding:17px 13px 21px}.features{gap:7px}.feature{min-height:105px;border-radius:15px;padding:12px 5px}.feature svg{width:32px;height:32px}.cta{min-height:66px;border-radius:16px}.info-links{gap:20px;margin-top:18px}}
+@media(max-height:760px) and (min-width:381px){main{align-items:flex-start;padding-top:10px}.shell{padding-top:18px}.logo{width:88px;height:88px}.brand{margin-bottom:10px}.kicker{margin-bottom:10px}h1{font-size:clamp(30px,7vw,43px);margin-bottom:12px}.rule{margin-bottom:14px}.intro{margin-bottom:16px}.feature{min-height:95px}.cta{min-height:62px}.small-note{margin-top:12px}}
 </style>
-
 </head>
-
 <body>
+<main>
+<section class="shell">
+  <!-- Replace logo.png with your client's logo image. Keep the file in this same folder. -->
+  <img class="logo" src="logo.png" alt="Project logo" onerror="this.style.display='none'">
+  <p class="brand">YOUR PROJECT NAME</p>
+  <p class="kicker">PROJECT INFORMATION</p>
+  <h1>Work From Home<br>Handwriting Project</h1>
+  <div class="rule"></div>
+  <p class="intro">Put pen to paper, from the comfort of home. Explore the project details and learn about the next steps on Telegram.</p>
 
-<div class="container">
+  <div class="features">
+    <div class="feature">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 21 24 7l17 14v20H28V28H20v13H7z"/></svg>
+      <span>Work from<br>home</span>
+    </div>
+    <div class="feature">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="m8 36 2-9L32 5a5 5 0 0 1 7 7L17 34l-9 2Z"/><path d="M30 10 38 18M31 40h11"/></svg>
+      <span>Handwriting<br>work</span>
+    </div>
+    <div class="feature">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 5h17l10 10v27a2 2 0 0 1-2 2H12a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3Z"/><path d="M29 5v11h10M16 26h14M16 33h9"/></svg>
+      <span>Pen &amp; paper</span>
+    </div>
+  </div>
 
-<img src="logo.png" class="logo">
+  <!-- Change the Telegram URL below. -->
+  <a class="cta" id="telegramBtn" href="https://t.me/YOUR_TELEGRAM_USERNAME" target="_blank" rel="noopener">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><path d="m5 22 37-15-10 35-10-14L5 22Z"/><path d="m22 28 20-21"/></svg>
+    <span>Join Telegram Channel</span><span aria-hidden="true">↗</span>
+  </a>
+  <p class="small-note">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+    Project details on our Telegram channel
+  </p>
+</section>
+</main>
 
-<h1>Time book publication</h1>
+<section style="max-width:680px;margin:0 auto;padding:0 14px 24px;text-align:center">
+  <nav class="info-links" aria-label="Privacy and cookie options">
+    <button type="button" id="privacyBtn" aria-expanded="false">Privacy notice</button>
+    <button type="button" id="cookieBtn" aria-expanded="false">Cookie settings</button>
+  </nav>
 
-<a class="btn" id="joinBtn" href="https://t.me/+9CIxpauETm1mMmNl">
-JOIN TELEGRAM
-</a>
+  <div class="notice" id="privacyPanel">
+    <h2>Privacy notice</h2>
+    <p>This landing page may use basic browser storage to remember your cookie choice. If Meta Pixel is enabled, it may measure page visits and button clicks after the required consent is given. Please do not submit personal or payment information through this page.</p>
+    <p>For questions about how project information is handled, contact the project administrator through the official contact details shared by the project owner.</p>
+  </div>
 
-<div class="timer">
-Redirect In
-<span id="count">030</span>
-Seconds
-</div>
+  <div class="notice" id="cookiePanel">
+    <h2>Cookie settings</h2>
+    <p><strong>Essential storage:</strong> used to remember your cookie preference and support basic page functionality.</p>
+    <p><strong>Measurement cookies:</strong> optional analytics or Meta Pixel cookies may be used to understand page visits and button clicks. They remain off unless you choose to allow them.</p>
+    <div class="notice-actions">
+      <button type="button" id="rejectCookies">Reject optional</button>
+      <button type="button" class="primary" id="acceptCookies">Allow optional</button>
+    </div>
+    <p id="cookieStatus" aria-live="polite" style="font-size:13px;margin-top:10px">Your current choice: not set.</p>
+  </div>
 
-<div class="card">📚 Online Writing Platform</div>
-
-<div class="card">🏠 Work From Home 100% Trusted</div>
-
-<div class="card">🎓 For Students & Housewives</div>
-
-<div class="card">💰 Advance Salary After Registration</div>
-
-<div class="card">⏰ 24×7 Platform Available</div>
-
-<div class="footer">
-<a id="adsBtn" href="#" target="_blank" style="color:#bbb;text-decoration:none;">
-
-</a>
-</div>
-
-</div>
+  <p class="disclaimer">Disclaimer: This site is an independent information page and is not affiliated with or endorsed by Meta Platforms, Inc. Facebook is a trademark of Meta Platforms, Inc. Project availability, eligibility, work requirements and any payment terms must be confirmed directly with the project organizer. Never pay a fee or share sensitive details unless you have independently verified the organization.</p>
+  <div class="footer">AD MANAGE BY <a href="https://t.me/YOUR_SNOWADS_TELEGRAM" target="_blank" rel="noopener">SNOWADS</a></div>
+</section>
 
 <script>
-const joinTelegram = "https://t.me/+9CIxpauETm1mMmNl";
-const adsTelegram = "";
-document.getElementById("joinBtn").href = joinTelegram;
-document.getElementById("adsBtn").href = adsTelegram;
-
-let time=030;
-
-const counter=document.getElementById("count");
-
-const timer=setInterval(()=>{
-
-time--;
-
-counter.innerHTML=time;
-
-if(time<=0){
-
-clearInterval(timer);
-
-window.location.href = joinTelegram;
-
+const privacyBtn=document.getElementById('privacyBtn');
+const cookieBtn=document.getElementById('cookieBtn');
+const privacyPanel=document.getElementById('privacyPanel');
+const cookiePanel=document.getElementById('cookiePanel');
+function togglePanel(which){
+  const isPrivacy=which==='privacy';
+  const panel=isPrivacy?privacyPanel:cookiePanel;
+  const other=isPrivacy?cookiePanel:privacyPanel;
+  const button=isPrivacy?privacyBtn:cookieBtn;
+  const otherButton=isPrivacy?cookieBtn:privacyBtn;
+  const willOpen=!panel.classList.contains('show');
+  panel.classList.toggle('show',willOpen);
+  other.classList.remove('show');
+  button.setAttribute('aria-expanded',String(willOpen));
+  otherButton.setAttribute('aria-expanded','false');
+  if(willOpen) panel.scrollIntoView({behavior:'smooth',block:'nearest'});
 }
+privacyBtn.addEventListener('click',()=>togglePanel('privacy'));
+cookieBtn.addEventListener('click',()=>togglePanel('cookie'));
 
-},1000);
+const status=document.getElementById('cookieStatus');
+function setCookieChoice(choice){
+  localStorage.setItem('site_cookie_choice',choice);
+  status.textContent='Your current choice: '+(choice==='accepted'?'optional measurement allowed.':'optional measurement rejected.');
+  if(choice==='accepted') loadMetaPixel();
+}
+const savedChoice=localStorage.getItem('site_cookie_choice');
+status.textContent='Your current choice: '+(savedChoice==='accepted'?'optional measurement allowed.':savedChoice==='rejected'?'optional measurement rejected.':'not set.');
+document.getElementById('acceptCookies').addEventListener('click',()=>setCookieChoice('accepted'));
+document.getElementById('rejectCookies').addEventListener('click',()=>setCookieChoice('rejected'));
 
+/* OPTIONAL META PIXEL:
+   Add your real Pixel ID below. Pixel loads only after optional cookies are accepted.
+   Keep the placeholder unchanged or blank if you are not using Meta Pixel.
+*/
+const META_PIXEL_ID='YOUR_PIXEL_ID';
+function loadMetaPixel(){
+  if(!META_PIXEL_ID || META_PIXEL_ID==='YOUR_PIXEL_ID' || window.metaPixelLoaded) return;
+  window.metaPixelLoaded=true;
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+  (window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init',META_PIXEL_ID);fbq('track','PageView');
+}
+if(savedChoice==='accepted') loadMetaPixel();
+document.getElementById('telegramBtn').addEventListener('click',()=>{
+  if(window.fbq) fbq('trackCustom','TelegramCommunityClick');
+});
 </script>
-
 </body>
 </html>
